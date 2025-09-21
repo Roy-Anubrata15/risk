@@ -1,0 +1,95 @@
+[
+  {
+    "id": 1758083434931,
+    "controlId": 1,
+    "category": "6.2",
+    "description": "Terms and conditions of employment :\n The contractual agreements with employees and contractors shall state their and the organization’s responsibilities for information security.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_SOP_Human Resource Security Management Procedure_v5.0"
+    ],
+    "createdAt": "2025-09-17T04:30:34.920Z",
+    "justification": "Risk Identified",
+    "updatedAt": "2025-09-18T05:07:20.135Z"
+  },
+  {
+    "id": 1758083434948,
+    "controlId": 2,
+    "category": "5.34",
+    "description": "Privacy and protection of personal identifiable information (PII) :\n The organization shall identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_POL_Compliance_Policy_v5.0"
+    ],
+    "createdAt": "2025-09-17T04:30:34.943Z"
+  },
+  {
+    "id": 1758083434964,
+    "controlId": 3,
+    "category": "5.2",
+    "description": "Information security roles and responsibilities :\n Information security roles and responsibilities shall be defined and allocated according to the organization needs.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_DOC_Roles, Responsibilities and Authorities_v5.0"
+    ],
+    "createdAt": "2025-09-17T04:30:34.960Z"
+  },
+  {
+    "id": 1758083434981,
+    "controlId": 4,
+    "category": "5.3",
+    "description": "Segregation of duties :\n Conflicting duties and conflicting areas of responsibility shall be segregated.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_DOC_Roles, Responsibilities and Authorities_v5.0"
+    ],
+    "createdAt": "2025-09-17T04:30:34.976Z"
+  },
+  {
+    "id": 1758083434997,
+    "controlId": 5,
+    "category": "5.4",
+    "description": "Management responsibilities :\n Management shall require all personnel to apply information security in accordance with the established information security policy, topic-specific policies and procedures of the organization.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_SOP_Human Resource Security Management Procedure_v5.0"
+    ],
+    "createdAt": "2025-09-17T04:30:34.993Z"
+  },
+  {
+    "id": 1758109185017,
+    "controlId": 6,
+    "category": "6.4",
+    "description": "Disciplinary process :\n A disciplinary process shall be formalized and communicated to take actions against personnel who have committed an information security breach.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_SOP_Human Resource Security Management Procedure_v5.0"
+    ],
+    "createdAt": "2025-09-17T11:39:45.007Z",
+    "justification": "Management Decision",
+    "updatedAt": "2025-09-18T05:07:50.641Z"
+  },
+  {
+    "id": 1758109185045,
+    "controlId": 7,
+    "category": "8.24",
+    "description": "Use of cryptography :\n Rules for the effective use of cryptography, including cryptographic key management, shall be defined and implemented.",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_POL_Encryption Policy_v5.0"
+    ],
+    "createdAt": "2025-09-17T11:39:45.041Z"
+  },
+  {
+    "id": 1758172736315,
+    "controlId": 8,
+    "category": "7.10",
+    "description": "na",
+    "status": "Planned",
+    "documentRef": [
+      "ISMS_POL_Asset Management Policy_v5.0",
+      "ISMS_SOP_Physical & Environmental Security Procedure_v5.0"
+    ],
+    "createdAt": "2025-09-18T05:18:56.305Z"
+  }
+]

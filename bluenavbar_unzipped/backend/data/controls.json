@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "category": "6.2",
+    "description": "Terms and conditions of employment :\n The contractual agreements with employees and contractors shall state their and the organization’s responsibilities for information security."
+  },
+  {
+    "id": 2,
+    "category": "5.34",
+    "description": "Privacy and protection of personal identifiable information (PII) :\n The organization shall identify and meet the requirements regarding the preservation of privacy and protection of PII according to applicable laws and regulations and contractual requirements."
+  },
+  {
+    "id": 3,
+    "category": "5.2",
+    "description": "Information security roles and responsibilities :\n Information security roles and responsibilities shall be defined and allocated according to the organization needs."
+  },
+  {
+    "id": 4,
+    "category": "5.3",
+    "description": "Segregation of duties :\n Conflicting duties and conflicting areas of responsibility shall be segregated."
+  },
+  {
+    "id": 5,
+    "category": "5.4",
+    "description": "Management responsibilities :\n Management shall require all personnel to apply information security in accordance with the established information security policy, topic-specific policies and procedures of the organization."
+  },
+  {
+    "id": 6,
+    "category": "6.4",
+    "description": "Disciplinary process :\n A disciplinary process shall be formalized and communicated to take actions against personnel who have committed an information security breach."
+  },
+  {
+    "id": 7,
+    "category": "8.24",
+    "description": "Use of cryptography :\n Rules for the effective use of cryptography, including cryptographic key management, shall be defined and implemented."
+  },
+  {
+    "id": 8,
+    "category": "7.10",
+    "description": "na"
+  }
+]
